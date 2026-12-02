@@ -1,0 +1,12 @@
+{
+  "place": "none",
+  "title": "Ports",
+  "palette": [
+    {
+      "title": "Open Ports panel",
+      "command": "mod.open",
+      "args": { "name": "ports" },
+      "words": "ports localhost server dev listen http"
+    }
+  ]
+}
